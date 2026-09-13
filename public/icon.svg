@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="16" stdDeviation="12" flood-color="#047857" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  
+  <!-- App Icon Background -->
+  <rect x="32" y="32" width="448" height="448" rx="112" fill="url(#bg)" filter="url(#shadow)" />
+  <rect x="32" y="32" width="448" height="428" rx="112" fill="#34d399" opacity="0.2" />
+
+  <!-- Stethoscope / Medical Cross Motif -->
+  <g fill="none" stroke="#ffffff" stroke-width="28" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Pulse Line / Heartbeat -->
+    <path d="M 120 270 L 190 270 L 220 180 L 270 340 L 310 240 L 340 270 L 392 270" stroke-width="24" />
+  </g>
+
+  <!-- Big Stethoscope Earpiece / Badge -->
+  <circle cx="256" cy="130" r="32" fill="#ffffff" />
+  <circle cx="256" cy="130" r="16" fill="#10b981" />
+
+  <!-- App Label Mini -->
+  <text x="256" y="420" text-anchor="middle" fill="#ffffff" font-family="-apple-system, Segoe UI, sans-serif" font-weight="900" font-size="44" letter-spacing="2">EPI CALC</text>
+</svg>
