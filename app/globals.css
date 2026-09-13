@@ -1,26 +1,141 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
+@layer base {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --duo-green: #58cc02;
+    --duo-green-dark: #46a302;
+    --duo-blue: #1cb0f6;
+    --duo-blue-dark: #1899d6;
+    --duo-purple: #ce82ff;
+    --duo-purple-dark: #a55eea;
+    --duo-orange: #ff9600;
+    --duo-orange-dark: #e58800;
+    --duo-red: #ff4b4b;
+    --duo-red-dark: #ea2b2b;
+    --duo-yellow: #ffc800;
+    --duo-yellow-dark: #e5b400;
+    --duo-gray-bg: #f7f7f7;
+    --duo-border: #e5e5e5;
   }
 }
 
+html, body, button, input, select, textarea {
+  font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f7f9fa;
+  color: #3c3c3c;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Duolingo-style 3D buttons */
+.btn-duo {
+  position: relative;
+  transition: transform 0.08s ease-in-out, box-shadow 0.08s ease-in-out;
+  cursor: pointer;
+  user-select: none;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.btn-duo:active {
+  transform: translateY(3px);
+}
+
+.btn-duo-green {
+  background-color: #58cc02;
+  box-shadow: 0 4px 0 #46a302;
+  color: white;
+}
+.btn-duo-green:active {
+  box-shadow: 0 1px 0 #46a302;
+}
+
+.btn-duo-blue {
+  background-color: #1cb0f6;
+  box-shadow: 0 4px 0 #1899d6;
+  color: white;
+}
+.btn-duo-blue:active {
+  box-shadow: 0 1px 0 #1899d6;
+}
+
+.btn-duo-orange {
+  background-color: #ff9600;
+  box-shadow: 0 4px 0 #e58800;
+  color: white;
+}
+.btn-duo-orange:active {
+  box-shadow: 0 1px 0 #e58800;
+}
+
+.btn-duo-red {
+  background-color: #ff4b4b;
+  box-shadow: 0 4px 0 #d32f2f;
+  color: white;
+}
+.btn-duo-red:active {
+  box-shadow: 0 1px 0 #d32f2f;
+}
+
+.btn-duo-purple {
+  background-color: #ce82ff;
+  box-shadow: 0 4px 0 #a55eea;
+  color: white;
+}
+.btn-duo-purple:active {
+  box-shadow: 0 1px 0 #a55eea;
+}
+
+.btn-duo-outline {
+  background-color: #ffffff;
+  border: 2px solid #e5e5e5;
+  box-shadow: 0 3px 0 #e5e5e5;
+  color: #4b4b4b;
+}
+.btn-duo-outline:hover {
+  background-color: #f7f7f7;
+}
+.btn-duo-outline:active {
+  box-shadow: 0 1px 0 #e5e5e5;
+}
+
+.btn-duo-outline-selected {
+  background-color: #ddf4ff;
+  border: 2px solid #84d8ff;
+  box-shadow: 0 3px 0 #1899d6;
+  color: #1899d6;
+}
+
+/* 3D Card Box */
+.card-duo {
+  background: #ffffff;
+  border: 2px solid #e5e7eb;
+  border-bottom: 4px solid #e5e7eb;
+  border-radius: 1.25rem;
+}
+
+/* Perspective for 3D flip card */
+.perspective-1000 {
+  perspective: 1000px;
+}
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+.backface-hidden {
+  backface-visibility: hidden;
+}
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+@keyframes bounce-subtle {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+.animate-bounce-subtle {
+  animation: bounce-subtle 2s infinite ease-in-out;
 }
